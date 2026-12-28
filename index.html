@@ -1,210 +1,381 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Glowing by Khansa Tabidy | قانون الجمال</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glowing by Khansa Tabidy | دليل طرق استخدام المنتجات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --burgundy: #5A1E28;
-      --burgundy-dark: #3D1219;
-      --bg-light: #F8F5F6;
-      --card-bg: #FFFFFF;
-      --text-dark: #2C2224;
-      --text-muted: #6B5B5E;
-      --border: #E8DFE1;
+      --wine: #3D1119;
+      --cream: #FAF6F4;
+      --gold: #D4AF37;
+      --white: #FFFFFF;
+      --text-dark: #2B1317;
+      --text-muted: #6E4F54;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-family: 'Tajawal', sans-serif;
     }
 
     body {
-      background-color: var(--bg-light);
+      background-color: var(--cream);
       color: var(--text-dark);
       line-height: 1.6;
+      padding-bottom: 40px;
     }
 
+    /* الهيدر العلوي */
     header {
-      background: linear-gradient(135deg, var(--burgundy), var(--burgundy-dark));
-      color: #FFFFFF;
+      background: linear-gradient(135deg, var(--wine) 0%, var(--burgundy) 100%);
+      color: var(--cream);
       text-align: center;
-      padding: 2.5rem 1.2rem 2rem;
+      padding: 28px 18px 26px;
+      border-bottom: 3px solid var(--gold);
     }
 
-    .brand-name {
-      font-size: 1.6rem;
-      font-weight: 700;
+    .logo-img {
+      width: 115px;
+      height: 115px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      margin-bottom: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    header h1 {
+      font-size: 1.45rem;
+      font-weight: 800;
       letter-spacing: 0.5px;
-      margin-bottom: 0.3rem;
-      direction: ltr;
+      margin-bottom: 4px;
     }
 
-    .slogan {
-      font-family: Georgia, serif;
-      font-size: 1.25rem;
-      opacity: 0.92;
-      margin-top: 0.25rem;
+    header .tagline {
+      font-size: 0.9rem;
+      color: var(--gold);
+      font-weight: 700;
     }
 
-    .subtitle {
-      font-size: 0.95rem;
-      opacity: 0.85;
-      margin-top: 0.5rem;
+    /* أزرار التواصل الاجتماعي */
+    .social-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: -16px auto 24px;
+      padding: 0 12px;
+      max-width: 560px;
     }
 
+    .social-btn {
+      background-color: var(--white);
+      color: var(--burgundy);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 25px;
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 3px 8px rgba(90, 30, 40, 0.08);
+      transition: all 0.2s;
+    }
+
+    .social-btn:hover {
+      background-color: var(--burgundy);
+      color: var(--white);
+    }
+
+    /* المحتوى الرئيسي */
     .container {
-      max-width: 900px;
+      max-width: 680px;
       margin: 0 auto;
-      padding: 1.5rem 1rem 3rem;
+      padding: 0 16px;
+    }
+
+    .intro-box {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .intro-kicker {
+      color: var(--gold);
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 4px;
     }
 
     .section-title {
       color: var(--burgundy);
-      font-size: 1.3rem;
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    /* أزرار التصفية الدائرية */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 8px 2px 14px;
+      margin-bottom: 8px;
+      scrollbar-width: none;
+    }
+
+    .filter-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-btn {
+      flex-shrink: 0;
+      background-color: var(--white);
+      color: var(--burgundy);
+      border: 1.5px solid #E5D4D8;
+      padding: 7px 16px;
+      border-radius: 25px;
+      font-size: 0.86rem;
       font-weight: 700;
-      margin: 1.5rem 0 1rem;
-      padding-bottom: 0.4rem;
-      border-bottom: 2px solid var(--border);
+      cursor: pointer;
+      transition: all 0.2s;
     }
 
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 1rem;
+    .filter-btn.active {
+      background-color: var(--burgundy);
+      color: var(--white);
+      border-color: var(--burgundy);
     }
 
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.2rem;
-      box-shadow: 0 2px 8px rgba(90, 30, 40, 0.05);
+    /* بطاقات المنتجات القابلة للفتح والإغلاق */
+    .products-list {
       display: flex;
       flex-direction: column;
+      gap: 12px;
+    }
+
+    .product-card {
+      background: var(--white);
+      border: 1px solid #EADCE0;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(90, 30, 40, 0.04);
+    }
+
+    .card-header {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 16px;
+      display: flex;
+      align-items: center;
       justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      text-align: right;
     }
 
-    .card h3 {
-      color: var(--burgundy);
-      font-size: 1.1rem;
-      margin-bottom: 0.4rem;
+    .card-header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
     }
 
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.92rem;
-      margin-bottom: 0.8rem;
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background-color: var(--burgundy);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      flex-shrink: 0;
     }
 
-    .tag {
+    .card-badge {
       display: inline-block;
-      background: #F4ECEE;
+      background-color: #F6EFE6;
+      color: #8A6B1C;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 12px;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
       color: var(--burgundy);
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 0.25rem 0.6rem;
-      border-radius: 20px;
-      align-self: flex-start;
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .chevron {
+      width: 20px;
+      height: 20px;
+      color: var(--burgundy);
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .product-card.open .chevron {
+      transform: rotate(180deg);
+    }
+
+    .card-body {
+      display: none;
+      padding: 0 16px 18px;
+      border-top: 1px solid #F2E8EA;
+      background-color: #FFFDFC;
+    }
+
+    .product-card.open .card-body {
+      display: block;
+    }
+
+    .card-img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin: 14px 0 10px;
+      border: 1px solid #EEE;
+    }
+
+    .card-note {
+      font-size: 0.88rem;
+      color: var(--text-dark);
+      background: var(--cream);
+      padding: 10px 12px;
+      border-radius: 8px;
     }
 
     footer {
       text-align: center;
-      padding: 1.5rem 1rem;
+      margin-top: 34px;
+      padding: 14px;
+      font-size: 0.82rem;
       color: var(--text-muted);
-      font-size: 0.88rem;
-      border-top: 1px solid var(--border);
-      background: #FFFFFF;
-    }
-
-    footer strong {
-      color: var(--burgundy);
     }
   </style>
 </head>
 <body>
 
+  <!-- الهيدر واللوقو -->
   <header>
-    <div class="brand-name" translate="no">Glowing by Khansa Tabidy</div>
-    <div class="slogan">قانون الجمال</div>
-    <div class="subtitle">كتالوج منتجات العناية بالبشرة والجسم</div>
+    <img src="IMG_4004.jpeg" alt="Glowing by Khansa Tabidy" class="logo-img" onerror="this.style.display='none'">
+    <h1>Glowing by Khansa Tabidy</h1>
+    <div class="tagline">#قانون_الجمال</div>
   </header>
 
+  <!-- روابط التواصل الرسمية -->
+  <div class="social-links">
+    <a href="https://www.facebook.com/share/g/1CihCwr3tS/?mibextid=wwXIfr" target="_blank" class="social-btn">قروب الفيسبوك</a>
+    <a href="https://www.facebook.com/share/1AeDddoS6D/?mibextid=wwXIfr" target="_blank" class="social-btn">صفحة الفيسبوك</a>
+    <a href="https://www.instagram.com/glowing_by_khansa_tabidy?jplx=NHRyc29xY3VkdWE=" target="_blank" class="social-btn">إنستغرام</a>
+    <a href="https://www.tiktok.com/@glowing.by.khansa?_r=1&_t=ZS-9CbfDKIUQ9E" target="_blank" class="social-btn">تيك توك</a>
+  </div>
+
   <main class="container">
-    <h2 class="section-title">المنتجات الرئيسية</h2>
-    <div class="products-grid">
-      <div class="card">
-        <div>
-          <h3>Double Glow & Double Glow Plus</h3>
-          <p>مجموعة العناية والإشراقة اليومية لتوحيد اللون ومنح البشرة نضارة واضحة وملمساً ناعماً.</p>
-        </div>
-        <span class="tag">الأكثر طلباً</span>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>MELLOW BUTTER GLOW</h3>
-          <p>زبدة ترطيب غنية تنساب بسهولة على الجسم وتمنح ترطيباً عميقاً يدوم طوال اليوم.</p>
-        </div>
-        <span class="tag">ترطيب الجسم</span>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>متوهج الدخان</h3>
-          <p>تركيبة مطوّرة لترطيب الجسم اليومي بلمسة ناعمة ولمعة صحية تناسب الروتين اليومي والمناسبات.</p>
-        </div>
-        <span class="tag">روتين يومي</span>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>فيلفت قلو</h3>
-          <p>ملمس مخملي خفيف يترك البشرة ناعمة ومشرقة دون أي إحساس دهني مزعج.</p>
-        </div>
-        <span class="tag">عناية يومية</span>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>سيروم فلتر قلو</h3>
-          <p>سيروم مركز يمنح البشرة إضاءة طبيعية ومظهراً صحياً متجانساً.</p>
-        </div>
-        <span class="tag">سيروم الوجه</span>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>تركيبة الـ25 وسن توهج الـ25</h3>
-          <p>روتين متكامل للعناية بالبشرة ودعم النضارة اليومية.</p>
-        </div>
-        <span class="tag">عناية متكاملة</span>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>انتيمنت</h3>
-          <p>منتج عناية لطيف ومخصص للمناطق الحساسة بملمس مريح وآمن.</p>
-        </div>
-        <span class="tag">عناية خاصة</span>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>صابونية شقائق النعمان</h3>
-          <p>صابونية تنظيف وتفتيح لطيفة تساعد على تنعيم البشرة وإزالة الشوائب اليومية.</p>
-        </div>
-        <span class="tag">تنظيف وتفتيح</span>
-      </div>
+    <div class="intro-box">
+      <div class="intro-kicker">روتينك الصحي خطوة بخطوة</div>
+      <h2 class="section-title">دليل طرق استخدام المنتجات</h2>
+      <p class="section-subtitle">اختاري المنتج من القائمة بالأسفل أو اضغطي على البطاقة لقراءة خطوات الاستخدام والمحاذير بوضوح تام.</p>
     </div>
+
+    <!-- أزرار التصفية الدائرية -->
+    <div class="filter-bar" id="filterBar"></div>
+
+    <!-- بطاقات المنتجات -->
+    <div class="products-list" id="productsList"></div>
   </main>
 
   <footer>
-    <p>جميع الحقوق محفوظة &copy; 2026 <strong translate="no">Glowing by Khansa Tabidy</strong></p>
+    © 2026 Glowing by Khansa Tabidy — جميع الحقوق محفوظة
   </footer>
+
+  <script>
+    const products = [
+      { id: "all-1", name: "تركيبة الـ 25 (لأصحاب البشرة الحساسة)", category: "تركيبة الـ 25", icon: "25", badge: "دليل البشرة الحساسة", image: "formula-25.jpg", note: "اكتبي هنا خطوات الاستخدام أو المحاذير الخاصة بتركيبة الـ 25." },
+      { id: "all-2", name: "بكدج سن الـ 25", category: "سن توهج الـ 25", icon: "★", badge: "مجموعة متكاملة", image: "sun-glow-25.jpg", note: "اكتبي هنا خطوات الاستخدام الخاصة ببكدج سن الـ 25." },
+      { id: "all-3", name: "دبل قلو بلس", category: "دبل قلو بلس", icon: "+", badge: "عناية مكثفة", image: "double-glow-plus.jpg", note: "طريقة الاستخدام الموضحة في الصورة أعلاه." },
+      { id: "all-4", name: "سيروم فلتر قلو", category: "فلتر قلو", icon: "FG", badge: "سيروم الإشراقة", image: "filter-glow.jpg", note: "طريقة الاستخدام الموضحة في الصورة أعلاه." },
+      { id: "all-5", name: "فيلفت قلو", category: "فيلفت قلو", icon: "VG", badge: "ترطيب ونعومة", image: "velvet-glow.jpg", note: "طريقة الاستخدام الموضحة في الصورة أعلاه." },
+      { id: "all-6", name: "انتيمنت", category: "انتيمنت", icon: "IN", badge: "عناية خاصة", image: "intimate.jpg", note: "طريقة الاستخدام الموضحة في الصورة أعلاه." },
+      { id: "all-7", name: "صابونية شقائق النعمان", category: "صابونية", icon: "SP", badge: "تنظيف وتفتيح", image: "poppy-soap.jpg", note: "طريقة الاستخدام الموضحة في الصورة أعلاه." },
+      { id: "all-8", name: "MELLOW BUTTER GLOW", category: "مجموعة الترطيب", icon: "MB", badge: "زبدة ترطيب", image: "mellow-butter.jpg", note: "طريقة الاستخدام الموضحة في الصورة أعلاه." },
+      { id: "all-9", name: "متوهج الدخان", category: "متوهج الدخان", icon: "MD", badge: "ترطيب يومي", image: "motaweh-dokhan.jpg", note: "طريقة الاستخدام الموضحة في الصورة أعلاه." }
+    ];
+
+    const categories = ["الكل", "دبل قلو بلس", "فلتر قلو", "فيلفت قلو", "تركيبة الـ 25", "سن توهج الـ 25", "متوهج الدخان"];
+    let activeCategory = "الكل";
+
+    const filterBar = document.getElementById("filterBar");
+    const productsList = document.getElementById("productsList");
+
+    function renderFilters() {
+      filterBar.innerHTML = "";
+      categories.forEach(cat => {
+        const btn = document.createElement("button");
+        btn.className = "filter-btn" + (cat === activeCategory ? " active" : "");
+        btn.textContent = cat;
+        btn.onclick = () => {
+          activeCategory = cat;
+          renderFilters();
+          renderProducts();
+        };
+        filterBar.appendChild(btn);
+      });
+    }
+
+    function renderProducts() {
+      productsList.innerHTML = "";
+      const filtered = activeCategory === "الكل"
+        ? products
+        : products.filter(p => p.category === activeCategory);
+
+      filtered.forEach(product => {
+        const card = document.createElement("div");
+        card.className = "product-card";
+        card.innerHTML = `
+          <button class="card-header" type="button">
+            <div class="card-header-right">
+              <div class="card-icon">${product.icon}</div>
+              <div>
+                <div class="card-badge">${product.badge}</div>
+                <div class="card-title">${product.name}</div>
+              </div>
+            </div>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="card-body">
+            <img src="${product.image}" alt="${product.name}" class="card-img" onerror="this.style.display='none'">
+            <div class="card-note">${product.note}</div>
+          </div>
+        `;
+        card.querySelector(".card-header").onclick = () => {
+          card.classList.toggle("open");
+        };
+        productsList.appendChild(card);
+      });
+    }
+
+    renderFilters();
+    renderProducts();
+  </script>
 
 </body>
 </html>
