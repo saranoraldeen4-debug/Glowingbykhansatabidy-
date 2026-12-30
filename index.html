@@ -4,228 +4,258 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Glowing by Khansa Tabidy | دليل طرق استخدام المنتجات</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --burgundy: #5A1E28;
       --wine: #3D1119;
+      --gold: #C8A265;
       --cream: #FAF6F4;
-      --gold: #D4AF37;
       --white: #FFFFFF;
-      --text-dark: #2B1317;
-      --text-muted: #6E4F54;
+      --text: #2E1A1E;
+      --muted: #6E5258;
+      --warning-bg: #FFF5F5;
+      --warning-border: #D98A95;
+      --shadow: 0 6px 18px rgba(90, 30, 40, 0.08);
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Tajawal', sans-serif;
     }
 
     body {
+      font-family: 'Tajawal', sans-serif;
       background-color: var(--cream);
-      color: var(--text-dark);
-      line-height: 1.7;
+      color: var(--text);
+      line-height: 1.8;
       padding-bottom: 40px;
     }
 
-    /* الهيدر العلوي */
     header {
-      background: linear-gradient(135deg, var(--wine) 0%, var(--burgundy) 100%);
-      color: var(--cream);
+      background: linear-gradient(160deg, var(--wine) 0%, var(--burgundy) 100%);
+      color: var(--white);
       text-align: center;
-      padding: 28px 18px 26px;
+      padding: 36px 16px 46px;
       border-bottom: 3px solid var(--gold);
     }
 
-    .logo-img {
-      width: 115px;
-      height: 115px;
+    .logo-wrap {
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--gold), #E8CFA0, var(--gold));
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
       object-fit: cover;
       border-radius: 50%;
-      border: 2px solid var(--gold);
-      margin-bottom: 12px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      display: block;
+      background-color: var(--wine);
     }
 
     header h1 {
       font-size: 1.45rem;
       font-weight: 800;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
       margin-bottom: 4px;
     }
 
-    header .tagline {
-      font-size: 0.9rem;
-      color: var(--gold);
+    .tagline {
+      color: #E8CFA0;
+      font-size: 0.95rem;
       font-weight: 700;
     }
 
-    /* أزرار التواصل الاجتماعي */
     .social-links {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: -16px auto 24px;
-      padding: 0 12px;
-      max-width: 560px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      max-width: 360px;
+      margin: -22px auto 26px;
+      padding: 0 14px;
     }
 
     .social-btn {
       background-color: var(--white);
       color: var(--burgundy);
       text-decoration: none;
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       font-weight: 700;
-      padding: 7px 14px;
-      border-radius: 25px;
+      padding: 11px 8px;
+      border-radius: 12px;
       border: 1.5px solid var(--gold);
-      box-shadow: 0 3px 8px rgba(90, 30, 40, 0.08);
-      transition: all 0.2s;
+      box-shadow: 0 4px 10px rgba(90, 30, 40, 0.1);
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
     }
 
-    .social-btn:hover {
+    .social-btn:hover,
+    .social-btn:active {
       background-color: var(--burgundy);
       color: var(--white);
+      border-color: var(--burgundy);
     }
 
-    /* المحتوى الرئيسي */
-    .container {
+    .intro {
+      text-align: center;
       max-width: 680px;
-      margin: 0 auto;
+      margin: 0 auto 20px;
       padding: 0 16px;
     }
 
-    .intro-box {
-      text-align: center;
-      margin-bottom: 18px;
-    }
-
-    .intro-kicker {
+    .intro .subtitle-badge {
+      display: inline-block;
       color: var(--gold);
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       font-weight: 700;
       margin-bottom: 4px;
     }
 
-    .section-title {
+    .intro h2 {
       color: var(--burgundy);
       font-size: 1.35rem;
       font-weight: 800;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
-    .section-subtitle {
-      color: var(--text-muted);
-      font-size: 0.88rem;
+    .intro p {
+      color: var(--muted);
+      font-size: 0.92rem;
     }
 
-    /* أزرار التصفية الدائرية */
-    .filter-bar {
+    .filters-wrap {
+      max-width: 820px;
+      margin: 0 auto 20px;
+      padding: 0 14px;
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding: 8px 2px 14px;
-      margin-bottom: 8px;
       scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 6px;
     }
 
-    .filter-bar::-webkit-scrollbar {
+    .filters-wrap::-webkit-scrollbar {
       display: none;
     }
 
     .filter-btn {
-      flex-shrink: 0;
+      flex: 0 0 auto;
       background-color: var(--white);
       color: var(--burgundy);
-      border: 1.5px solid #E5D4D8;
-      padding: 7px 16px;
-      border-radius: 25px;
+      border: 1.5px solid rgba(90, 30, 40, 0.18);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: inherit;
       font-size: 0.86rem;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.2s;
+      transition: all 0.2s ease;
     }
 
     .filter-btn.active {
       background-color: var(--burgundy);
       color: var(--white);
       border-color: var(--burgundy);
+      box-shadow: 0 4px 10px rgba(90, 30, 40, 0.2);
     }
 
-    /* بطاقات المنتجات القابلة للفتح والإغلاق */
-    .products-list {
+    .cards-container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 14px;
       display: flex;
       flex-direction: column;
       gap: 12px;
     }
 
     .product-card {
-      background: var(--white);
-      border: 1px solid #EADCE0;
+      background-color: var(--white);
       border-radius: 16px;
+      border: 1px solid rgba(200, 162, 101, 0.35);
+      box-shadow: var(--shadow);
       overflow: hidden;
-      box-shadow: 0 3px 10px rgba(90, 30, 40, 0.04);
+      transition: transform 0.2s ease;
+    }
+
+    .product-card.hidden {
+      display: none;
     }
 
     .card-header {
       width: 100%;
-      background: none;
+      background: transparent;
       border: none;
-      padding: 16px;
+      padding: 14px 16px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
       cursor: pointer;
       text-align: right;
+      font-family: inherit;
     }
 
-    .card-header-right {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .card-icon {
-      width: 44px;
-      height: 44px;
+    .product-icon {
+      width: 54px;
+      height: 54px;
       border-radius: 12px;
-      background-color: var(--burgundy);
+      background: linear-gradient(135deg, var(--burgundy), var(--wine));
       color: var(--gold);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      font-size: 0.95rem;
+      font-size: 1rem;
       flex-shrink: 0;
+      border: 1.5px solid var(--gold);
+      overflow: hidden;
+    }
+
+    .product-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-title-group {
+      flex: 1;
     }
 
     .card-badge {
       display: inline-block;
-      background-color: #F6EFE6;
-      color: #8A6B1C;
-      font-size: 0.72rem;
+      background-color: var(--cream);
+      color: var(--gold);
+      font-size: 0.74rem;
       font-weight: 700;
       padding: 2px 10px;
-      border-radius: 12px;
+      border-radius: 999px;
       margin-bottom: 4px;
     }
 
     .card-title {
       color: var(--burgundy);
-      font-size: 1rem;
+      font-size: 1.05rem;
       font-weight: 800;
+      line-height: 1.35;
     }
 
     .chevron {
-      width: 20px;
-      height: 20px;
       color: var(--burgundy);
+      font-size: 1.2rem;
+      font-weight: 700;
       transition: transform 0.25s ease;
       flex-shrink: 0;
     }
@@ -236,360 +266,535 @@
 
     .card-body {
       display: none;
-      padding: 4px 16px 18px;
-      border-top: 1px solid #F2E8EA;
-      background-color: #FFFDFC;
+      padding: 0 18px 20px;
+      border-top: 1px solid rgba(90, 30, 40, 0.08);
+      font-size: 0.94rem;
+      color: var(--text);
     }
 
     .product-card.open .card-body {
       display: block;
     }
 
-    .info-section {
-      margin-top: 14px;
-      background: var(--cream);
-      border-radius: 12px;
-      padding: 12px 14px;
-      border-right: 3px solid var(--gold);
-    }
-
-    .info-section.warning {
-      background: #FDF3F4;
-      border-right-color: var(--burgundy);
-    }
-
-    .info-heading {
+    .card-body h4 {
       color: var(--burgundy);
-      font-size: 0.92rem;
+      font-size: 0.98rem;
       font-weight: 800;
+      margin: 16px 0 8px;
+    }
+
+    .card-body p {
+      margin-bottom: 10px;
+    }
+
+    .card-body ul,
+    .card-body ol {
+      padding-right: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card-body li {
       margin-bottom: 6px;
     }
 
-    .info-list {
-      padding-right: 18px;
-      font-size: 0.88rem;
-      color: var(--text-dark);
-    }
-
-    .info-list li {
-      margin-bottom: 5px;
-    }
-
-    .info-text {
-      font-size: 0.88rem;
-      color: var(--text-dark);
-    }
-
-    .schedule-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-      margin-top: 8px;
-    }
-
-    .schedule-item {
-      background: var(--white);
-      border: 1px solid #EADCE0;
+    .warning-box {
+      background-color: var(--warning-bg);
+      border-right: 4px solid var(--warning-border);
+      padding: 12px 14px;
       border-radius: 10px;
-      padding: 8px 10px;
-      text-align: center;
-      font-size: 0.82rem;
+      margin-top: 14px;
     }
 
-    .schedule-item strong {
-      display: block;
-      color: var(--burgundy);
-      font-size: 0.85rem;
+    .warning-box h4 {
+      margin-top: 0;
+      color: #8E2433;
+    }
+
+    .note-box {
+      background-color: var(--cream);
+      border-right: 4px solid var(--gold);
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-top: 12px;
     }
 
     footer {
       text-align: center;
       margin-top: 34px;
-      padding: 14px;
-      font-size: 0.82rem;
-      color: var(--text-muted);
+      padding: 0 16px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    footer .brand-line {
+      color: var(--burgundy);
+      font-weight: 800;
+      margin-bottom: 4px;
     }
   </style>
 </head>
 <body>
 
-  <!-- الهيدر واللوقو -->
   <header>
-    <img src="IMG_4004.jpeg" alt="Glowing by Khansa Tabidy" class="logo-img" onerror="this.style.display='none'">
+    <div class="logo-wrap">
+      <img src="IMG_4004.jpeg" alt="Glowing by Khansa Tabidy" />
+    </div>
     <h1>Glowing by Khansa Tabidy</h1>
-    <div class="tagline">#قانون_الجمال</div>
+    <p class="tagline">#قانون_الجمال</p>
   </header>
 
-  <!-- روابط التواصل الرسمية -->
-  <div class="social-links">
-    <a href="https://www.facebook.com/share/g/1CihCwr3tS/?mibextid=wwXIfr" target="_blank" class="social-btn">قروب الفيسبوك</a>
-    <a href="https://www.facebook.com/share/1AeDddoS6D/?mibextid=wwXIfr" target="_blank" class="social-btn">صفحة الفيسبوك</a>
-    <a href="https://www.instagram.com/glowing_by_khansa_tabidy?jplx=NHRyc29xY3VkdWE=" target="_blank" class="social-btn">إنستغرام</a>
-    <a href="https://www.tiktok.com/@glowing.by.khansa?_r=1&_t=ZS-9CbfDKIUQ9E" target="_blank" class="social-btn">تيك توك</a>
+  <nav class="social-links" aria-label="روابط التواصل الاجتماعي">
+    <a href="#" target="_blank" rel="noopener" class="social-btn">تابعينا على قروبنا</a>
+    <a href="#" target="_blank" rel="noopener" class="social-btn">تابعينا على فيسبوك</a>
+    <a href="#" target="_blank" rel="noopener" class="social-btn">تابعينا على إنستغرام</a>
+    <a href="#" target="_blank" rel="noopener" class="social-btn">تابعينا على تيك توك</a>
+  </nav>
+
+  <section class="intro">
+    <span class="subtitle-badge">روتينك الصحي خطوة بخطوة</span>
+    <h2>دليل طرق استخدام المنتجات</h2>
+    <p>في المرجع ده حتلقوا طرق استخدام منتجاتنا بالتفصيل، مع خطوات الاستخدام والمحاذير الواجب مراعاتها، وكيفية التعامل مع البشرة في الحالات المختلفة.</p>
+  </section>
+
+  <div class="filters-wrap" id="filters">
+    <button class="filter-btn active" data-filter="all">الكل</button>
+    <button class="filter-btn" data-filter="velvet">فيلفيت قلو</button>
+    <button class="filter-btn" data-filter="sun25">تركيبة سن الـ25</button>
+    <button class="filter-btn" data-filter="sensitive25">سن الـ25 للبشرة الحساسة</button>
+    <button class="filter-btn" data-filter="sun25pkg">بكج سن الـ25</button>
+    <button class="filter-btn" data-filter="filterglow">سيروم فلتر قلو</button>
+    <button class="filter-btn" data-filter="melasma">باكج الكلف</button>
+    <button class="filter-btn" data-filter="intimate">تركيبة أنتميت</button>
+    <button class="filter-btn" data-filter="doubleglow">دبل قلو</button>
+    <button class="filter-btn" data-filter="kanoon">زيت كنون</button>
+    <button class="filter-btn" data-filter="anemone">صابونية شقائق النعمان</button>
+    <button class="filter-btn" data-filter="dokhan">تركيبة الدخان المتوهج</button>
+    <button class="filter-btn" data-filter="patchtest">اختبار التحسس</button>
   </div>
 
-  <main class="container">
-    <div class="intro-box">
-      <div class="intro-kicker">روتينك الصحي خطوة بخطوة</div>
-      <h2 class="section-title">دليل طرق استخدام المنتجات</h2>
-      <p class="section-subtitle">اختاري المنتج من القائمة بالأسفل أو اضغطي على البطاقة لقراءة خطوات الاستخدام والمحاذير بوضوح تام.</p>
-    </div>
+  <main class="cards-container" id="cards">
 
-    <!-- أزرار التصفية الدائرية -->
-    <div class="filter-bar" id="filterBar"></div>
+    <!-- 1. فيلفيت قلو -->
+    <article class="product-card" data-category="velvet">
+      <button class="card-header" type="button">
+        <div class="product-icon">VG</div>
+        <div class="card-title-group">
+          <span class="card-badge">مكونات مهدئة ومرممة</span>
+          <div class="card-title">فيلفيت قلو</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <p style="margin-top:12px;">جاهزة معاي نغير العالم؟ 😌 كأنّه زودتها شوية!</p>
+        <p>جاهزة معاي أغير نظرتك لبشرتك، وكمان أكمل ليك الروتين الصحي بتاعك؟ منتج فليفت قلو ده صديق البشرة. تركيبته ثرية جداً بالمكونات المهدئة والمرممة للبشرة، والبتدعم حاجز البشرة وصحتها.</p>
+        <h4>تعالي أقول ليك طريقة الاستخدام:</h4>
+        <ul>
+          <li>تغسلي وجهك كويس بعد استخدام أي تركيبة أو سيروم أو بكج.</li>
+          <li>استخدمي كمية مناسبة من فليفت قلو على البشرة، وبنقدر نخليه فترة طويلة حسب الحاجة.</li>
+          <li>فليفت قلو بنستخدمو في حالات الاحمرار أو التحسس أو التهيج، أو لو عايزة تحافظي على بشرتك من العوامل الخارجية، لانو غني بمضادات الأكسدة.</li>
+          <li>فليفت قلو ممكن تستخدميه بعد المقشرات أو الكريمات البتحتوي على مواد تفتيح، وكمان عشان تحافظي على بشرتك وتدعمي حاجزها.</li>
+          <li>وأثناء استخدامه ممكن تدمجي معاه الترطيب.</li>
+        </ul>
+        <div class="warning-box">
+          <h4>محاذير استخدام فليفت قلو:</h4>
+          <ul>
+            <li>أثناء استخدامه، تجنبي التعرض للشمس أو الحرارة المباشرة.</li>
+            <li>وممكن تستخدميه كمان للمساعدة في ترميم المناطق الحساسة.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
 
-    <!-- بطاقات المنتجات -->
-    <div class="products-list" id="productsList"></div>
+    <!-- 2. تركيبة سن الـ25 -->
+    <article class="product-card" data-category="sun25">
+      <button class="card-header" type="button">
+        <div class="product-icon">25</div>
+        <div class="card-title-group">
+          <span class="card-badge">عناية بالوجه</span>
+          <div class="card-title">تركيبة سن الـ25</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <p style="margin-top:12px;">سن ال25 جزء أساسي من الروتين لكن م كل الروتين عشان كده لازم يكون عندنا روتين متكامل.</p>
+        <h4>طريقة الاستخدام:</h4>
+        <ul>
+          <li>أول حاجه هتغسلي وجهك بغسول مناسب مع نوع بشرتنا ونجففه بس نخلي على طبقه خفيفه من الماء.</li>
+          <li>باخد كميه بسيطه من التركيبه واراعي انو يدي تكون جافه تماما وانا باخد منها.</li>
+          <li>ح امسح وجهي طبقه رقيقه واخليها من 5 لي 7 ساعات.</li>
+          <li>بعد كده ح اغسل وجهي واستعمل مرطب وبضيف جزء من الترميم واخليهم في البشره اطول فتره ممكنه.</li>
+          <li>بنستخدم التركيبه 5 ايام ف الاسبوع وفي يومين بنستخدمهم فيهم فقط الترميم والترطيب.</li>
+        </ul>
+        <div class="warning-box">
+          <h4>لازم نراعي المحاذير دي أثناء استخدام التركيبة:</h4>
+          <ul>
+            <li>م نتعرض لي حراره المطبخ او ضوء الشمس من دون واقي شمس [ممكن نعمل ماسك عشان يكون عازل من حراره المطبخ].</li>
+            <li>لازم الغسول يكون مناسب.</li>
+            <li>لازم لازم بكون عندنا مرمم مناسب جدا.</li>
+            <li>احيانا ممكن نحس بي لسعه اول م نمسح التركيبه وده من فيتامين سي خصوصا لو كانت البشره بتعاني من الجفاف قبل التركيبه.</li>
+            <li>النتيجه مختلفه من بشره لي بشره لانو نحن بنعالج اول ثم نجمل.</li>
+          </ul>
+        </div>
+        <div class="note-box">
+          <p style="margin:0;">[مختلفين في السرعه بتاعت النتيجه لكن بناكد ليك انو كل الجربوها اتفقو على انها جوهره وانو الكريم فوق الممتاز ونتائجه مبهرة جدا] 🩷</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3. سن الـ25 للبشرة الحساسة -->
+    <article class="product-card" data-category="sensitive25">
+      <button class="card-header" type="button">
+        <div class="product-icon">S25</div>
+        <div class="card-title-group">
+          <span class="card-badge">دليل البشرة الحساسة</span>
+          <div class="card-title">سن الـ25 للبشرة الحساسة</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <h4>1. سبب التحسس</h4>
+        <p>التحسس ممكن يكون من مركبين هما:</p>
+        <ul>
+          <li>مركب النياسيناميد.</li>
+          <li>الأسكوربيك أسيد.</li>
+        </ul>
+        <p>أحياناً وجودهما معاً أو وجود واحد منهما بيعمل لينا تحسس.</p>
+        <h4>2. أعراض التحسس</h4>
+        <p>التحسس بيظهر في شكل:</p>
+        <ul>
+          <li>إحمرار.</li>
+          <li>حبوب زي الحمو نيل.</li>
+        </ul>
+        <h4>3. طريقة التعامل مع التحسس</h4>
+        <ul>
+          <li>ننتظر لحدي ما التحسس يهدأ، وفي الفترة دي هنستعمل فقط الفيلفيت قلو أو أي مرمم يناسبك، وخلونا نتفق أن الترطيب حاجة أساسية.</li>
+          <li>أول ما التحسس يقل ويبدأ يختفي، هتاخدي:
+            <ul>
+              <li>نقطة من التركيبة.</li>
+              <li>نقطتين من الترطيب.</li>
+              <li>نقطة من المرمم.</li>
+            </ul>
+          </li>
+        </ul>
+        <div class="note-box">
+          <strong>ملحوظة:</strong>
+          <p style="margin:4px 0 0;">بالطريقة دي بقلل من حدية فيتامين سي والنياسيناميد وبخليها مناسبة للبشرة. بالطريقة دي هنقدر نتخلص من التحسس ونستخدم التركيبة.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4. بكج سن الـ25 -->
+    <article class="product-card" data-category="sun25pkg">
+      <button class="card-header" type="button">
+        <div class="product-icon">★</div>
+        <div class="card-title-group">
+          <span class="card-badge">مجموعة متكاملة</span>
+          <div class="card-title">بكج سن الـ25</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <h4>أولاً: مكونات البكج</h4>
+        <p>البكج مكوّن من تركيبة سن ال٢٥ وسيروم فلتر قلو.</p>
+        <h4>ثانياً: طريقة الاستخدام</h4>
+        <ol>
+          <li>بتغسلي بشرتك بالغسول المناسب لنوع بشرتك، وبتخلي فيها شوية من نقاط الموية.</li>
+          <li>استخدمي كمية مناسبة من السيروم على البشرة كلها، بطبقة رقيقة، وعمميها على كامل الوجه بحيث إنو كل وجهك يتغطى بالسيروم.</li>
+          <li>بتخلي السيروم لمدة نص ساعة.</li>
+          <li>بعدها استخدمي كمية مناسبة من تركيبة سن ال٢٥، بطبقة رقيقة جداً على كامل الوجه، وبتخليها لمدة ثلاث ساعات.</li>
+          <li>بعدها بتغسلي بشرتك وبتستخدمي الترطيب والترميم.</li>
+        </ol>
+        <h4>ثالثاً: التدرّج في ساعات الاستخدام</h4>
+        <ul>
+          <li>اليوم الأول والثاني: بنستخدم التركيبة لمدة ثلاث ساعات.</li>
+          <li>اليوم الثالث والرابع: بنزيد فترة الاستخدام تدريجياً من ثلاث ساعات إلى خمس ساعات، وبنستخدم التركيبة لمدة خمس ساعات.</li>
+          <li>اليوم الخامس: بنزيد فترة الاستخدام لمدة سبع ساعات.</li>
+        </ul>
+        <p>التدريج ده عشان البشرة تتقبل التقشير وما يكون في أي نوع من أنواع التحسس. الروتين حيكون لمدة خمسة أيام في الأسبوع، واليوم السادس والسابع حنوقف التركيبة، وحنستخدم فقط الترطيب والترميم.</p>
+        <div class="warning-box">
+          <h4>رابعاً: المحاذير أثناء استخدام بكج سن الـ25</h4>
+          <ol>
+            <li>التعرض للشمس والحرارة المباشرة: يمنع منعاً باتاً التعرض للشمس أو الحرارة المباشرة من غير استخدام واقي شمس نوع جيد جداً. وفي حال دخولك للمطبخ، ممكن استبدال واقي الشمس بماسك طبيعي عازل للحرارة لحماية بشرتك من التعرض للحرارة.</li>
+            <li>التقشير الفيزيائي: يمنع استخدام التقشير الفيزيائي، أو أي نوع من أنواع السكرب. يعني ما حنستخدم أي سكراب ندعك بيه البشرة، وما حندعك البشرة بأي حاجة قاسية، لأنو الباكيج فيه تقشير مضاعف، فلازم نتعامل مع البشرة بلطف.</li>
+            <li>الفيشل: ما حنعمل فيشل في الفترة دي.</li>
+            <li>الترطيب والترميم: أحرصوا إنو يكون في روتينكم:
+              <ul>
+                <li>مرمم لتوازن حاجز البشرة.</li>
+                <li>مرطب مناسب لنوع البشرة.</li>
+                <li>غسول مناسب لنوع البشرة.</li>
+                <li>واقي شمس نوع جيد جداً، عشان يساعد في حماية البشرة من الشمس والحرارة.</li>
+              </ul>
+            </li>
+          </ol>
+          <p style="margin-bottom:0;">البشرة معرضة لتقشير مضاعف، فلازم نراعي الخطوات دي جداً، ونتعامل مع البشرة برفق. الترطيب والترميم بيساعدوا البشرة إنها تكمل دورة التقشير بصورة أفضل، وعشان نحصل على أفضل نتيجة ونقلل من الاحمرار.</p>
+        </div>
+        <h4>خامساً: في حال ظهور احمرار أو تحسس</h4>
+        <p>ما نقلق ابدا دا احيانا بيحصل بسبب تركيز فايتمين سي العالي في البكج. في حال ظهور تحسس أو احمرار أو حبوب صغيرة على البشرة، بنبدأ نقلل الساعات، وأول حاجة بنفصل البكدج ونستخدم التركيبة فقط، مع تقليل ساعات استخدام التركيبة وزيادة فترة الترطيب والترميم. في الفترة دي لازم نستخدم مرمم نوع ممتاز جداً، ويفضل استخدام فيلفيت قلو. حنستخدم التركيبة لمدة ثلاث ساعات، ونستخدم الترميم لمدة ست ساعات. بعد ما البشرة تهدأ تماماً، بنبدأ نرجع تدريجياً ونزيد ساعات استخدام التركيبة.</p>
+        <h4>سادساً: في حال وجود آثار حبوب في البشرة</h4>
+        <p>في حال وجود آثار حبوب في البشرة، بنستخدم السيروم كنقاط على الأثر نفسه، مع الترطيب والترميم لكامل الوجه، لغاية ما الآثار اللونية تتوحد مع لون البشرة. بعدها بنبدأ نستخدم السيروم على كامل البشرة.</p>
+      </div>
+    </article>
+
+    <!-- 5. سيروم فلتر قلو -->
+    <article class="product-card" data-category="filterglow">
+      <button class="card-header" type="button">
+        <div class="product-icon">FG</div>
+        <div class="card-title-group">
+          <span class="card-badge">سيروم الإشراقة</span>
+          <div class="card-title">سيروم فلتر قلو</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <h4>طريقة الاستخدام:</h4>
+        <ol>
+          <li>اغسلي بشرتك كويس جداً بالغسول المناسب لنوع بشرتك.</li>
+          <li>خلي في بشرتك شوية نقاط موية.</li>
+          <li>وزّعي كمية مناسبة من السيروم على بشرتك بحركات دائرية خفيفة، بحيث تغطّي كل البشرة.</li>
+          <li>اتركي السيروم لمدة خمس ساعات، وبعدها اغسلي بشرتك واستخدمي المرطب والمرمم.</li>
+        </ol>
+        <p>الروتين مهم جداً عشان نحصل على أفضل نتيجة. احرصي يكون عندك:</p>
+        <ul>
+          <li>غسول مناسب لنوع بشرتك.</li>
+          <li>واقي شمس بجودة عالية.</li>
+          <li>مرطب مناسب لنوع بشرتك.</li>
+          <li>مرمم يساعد حاجز البشرة على التوازن.</li>
+        </ul>
+        <div class="warning-box">
+          <h4>المحاذير أثناء استخدام سيروم فلتر قلو:</h4>
+          <ul>
+            <li>ممنوع تتعرّضي للحرارة أو الشمس المباشرة أثناء فترة استخدام السيروم.</li>
+            <li>يُمنع منعاً باتاً استخدام الفيشل أو التقشير الكيميائي خلال فترة استخدام السيروم.</li>
+            <li>في حال اضطرّيتي تتعرّضي للحرارة، لازم تستخدمي واقي شمس وممكن نستبدله بماسك بيتي في حال دخولك المطبخ والتعرض للحراره.</li>
+          </ul>
+          <p>لو ظهر احمرار أو حبوب صغيرة في البشرة، ما تقلقي ابدا دا بيحصل بسبب تركيز فايتمين سي العالي في السيروم. نبدا نقلل استخدام السيروم لمدة ٣ ساعات مع زياده فتره الترطيب والترميم ومرمم فيلفت قلو مناسب جدا في الفتره دي. بعدما البشره تهدأ تماما نبدا نزيد فترة السيروم تدريجيا.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 6. باكج الكلف -->
+    <article class="product-card" data-category="melasma">
+      <button class="card-header" type="button">
+        <div class="product-icon">ML</div>
+        <div class="card-title-group">
+          <span class="card-badge">عناية متخصصة</span>
+          <div class="card-title">باكج الكلف</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <p style="margin-top:12px;">عشان تحصلي على أفضل عناية ببشرتك أثناء استخدام تركيبة الكلف، مهم جداً تلتزمي بخطوات الاستخدام وتهتمي بالترطيب والترميم، لأن البشرة في الفترة دي ممكن تكون أكثر حساسية وعرضة للتهيج.</p>
+        <h4>أولاً: مرحلة الترميم وتجهيز البشرة – أول 4 أيام</h4>
+        <p>خلال أول أربعة أيام، استخدمي المرمم فقط، بهدف دعم حاجز البشرة وتجهيزها قبل البدء بتركيبة الكلف، لأن التركيبة ممكن تكون قوية على البشرة.</p>
+        <h4>ثانياً: مرحلة إدخال تركيبة الكلف بالتدريج</h4>
+        <p><strong>اليوم الخامس:</strong></p>
+        <ul>
+          <li>اغسلي بشرتك بغسول لطيف مناسب للبشرة الحساسة.</li>
+          <li>على بشرة نظيفة ورطبة رطوبة خفيفة، استخدمي تركيبة الكلف.</li>
+          <li>اتركيها لمدة 40 دقيقة فقط، ثم اغسلي وجهك جيداً.</li>
+          <li>استخدمي المرطب، وبعده الترميم حسب تعليمات استخدام المنتجات.</li>
+        </ul>
+        <p><strong>اليوم السادس:</strong></p>
+        <p>نبدا بتدريج زيادة الزمن التركيبه على البشره وتركها ساعه كامله مع اتباع روتين الترطيب والترميم…. نستمر بوضع التركيبه لمدة ساعه على مدار الايام وممكن بعد اربعه ايام نزيد الفتره لمدة تصل إلى اربعه ساعات.</p>
+        <div class="warning-box">
+          <h4>ثالثاً: لو حصل تهيج أو تحسس؟</h4>
+          <p style="margin-bottom:0;">لو ظهر احمرار واضح أو حرقان أو تقشر شديد، أوقفي تركيبة الكلف وركزي على العناية اللطيفة بالبشرة. لا تستخدمي خلطات منزلية من التركيبة والمرطب والمرمم لعلاج التهيج من غير توجيه مختص؛ لأن خلط المنتجات ممكن يغيّر تأثيرها ويزيد التهيج. وإذا كان التهيج شديداً أو مستمراً، راجعي طبيب جلدية.</p>
+        </div>
+        <h4>رابعاً: الترطيب والترميم أساس نجاح الروتين</h4>
+        <p>اهتمي بالترطيب والترميم بصورة منتظمة للمحافظة على حاجز البشرة وتقليل الجفاف والتهيج. استخدمي واقي شمس نوعيه جيده ومناسبه لنوع بشرتك، وجدديه عند التعرض للشمس، مع تجنب الحرارة المباشرة قدر الإمكان.</p>
+      </div>
+    </article>
+
+    <!-- 7. تركيبة أنتميت -->
+    <article class="product-card" data-category="intimate">
+      <button class="card-header" type="button">
+        <div class="product-icon">IN</div>
+        <div class="card-title-group">
+          <span class="card-badge">عناية خاصة</span>
+          <div class="card-title">تركيبة أنتميت</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <h4>1. الخطوات الأساسية للاستخدام</h4>
+        <ul>
+          <li>نغسل المناطق الحساسة ونجففها كويس.</li>
+          <li>استخدمي كمية مناسبة من كريم أنتميت ووزعيها على المناطق الحساسة [الرقبة - الإبطين - بين الفخذين - المؤخرة] مع مراعاة عدم إدخال التركيبة إلى داخل المهبل.</li>
+          <li>مدة استخدام التركيبة من 4 إلى 6 ساعات، وبعدها بنغسل التركيبة ونرطب بمرطب سوفتينر أو أي مرطب مناسب.</li>
+          <li>بنستخدم التركيبة 5 أيام في الأسبوع.</li>
+          <li>ظهور النتيجة بيختلف من بشرة للتانية وحسب عمق التصبغ.</li>
+        </ul>
+        <div class="warning-box">
+          <h4>2. المحاذير الواجب مراعاتها</h4>
+          <ul>
+            <li>أولاً: ما بنستخدم التركيبة مباشرة بعد إزالة الشعر، لازم ننتظر لحدي ما المسامات تقفل.</li>
+            <li>ثانياً: عدم استخدامها مباشرة بعد الليزر.</li>
+            <li>ثالثاً: عدم تقشير المنطقة فيزيائياً وعدم الفرك في المنطقة.</li>
+            <li>رابعاً: مراعاة اكتمال دورة التقشير مع الترطيب عشان نحصل على أفضل نتيجة.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 8. دبل قلو -->
+    <article class="product-card" data-category="doubleglow">
+      <button class="card-header" type="button">
+        <div class="product-icon">DG</div>
+        <div class="card-title-group">
+          <span class="card-badge">عناية مكثفة للجسم</span>
+          <div class="card-title">دبل قلو</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <p style="margin-top:12px;">قبل ما تبدي استخدام دبل قلو خلونا نمشي خطوة خطوة 👇🏼</p>
+        <h4>الخطوة الأولى: مرحلة الترطيب والتهيئة</h4>
+        <p>قبل استخدام الكريم بنبدأ بترطيب الجسم لمدة يومين إلى 3 أيام باستخدام زيت كنون أو زيت اللوز المر أو زيت بذور العنب أو أي زيت مناسب لبشرتك. المرحلة دي مهمة جداً.</p>
+        <h4>الخطوة الثانية: مرحلة استخدام دبل قلو</h4>
+        <p>بعد ما نكمل مرحلة الترطيب، بناخد كمية مناسبة من الكريم ونوزعها على الجسم، مع تجنب استخدام المنتج على الوجه والرقبة والمناطق الحساسة. بنترك الكريم لمدة 5 إلى 7 ساعات، وبعدها بنكتفي بالترطيب. ما في داعي تغسلي الكريم إلا لو ريحته ما ناسبتك وفي الحالة دي ممكن تغسليه وتواصلي الترطيب.</p>
+        <p>حانكون مستمرين لحدي ما تبدأ تظهر معانا القشرة بصورة واضحة. في المرحلة دي حانبدأ بالترطيب، وممكن نستخدم الأكياس مع المرطب، ولازم وضروري جداً نستخدم زيت؛ لأن الزيت بتغلغل في المسام وبقدر يساعدنا نطلع القشرة بصورة أسهل وأجمل. وممكن نستخدم أي سكراب أو دلكة أو عروكة أو حتى حمام مغربي عشان يساعدنا نتخلص من القشرة ونستمتع بالبشرة الصحية والموحدة.</p>
+        <h4>أشكال القشرة</h4>
+        <p>بنراقب استجابة البشرة، وظهور التقشير بيختلف من جسم للتاني. ممكن تلاحظي:</p>
+        <ul>
+          <li>خشونة ولونك بقى أغمق.</li>
+          <li>أحياناً قشور واضحة ومرئية في البشرة.</li>
+          <li>وأحياناً تحسي في تفتيح ونضارة واضحة من دون ظهور القشرة.</li>
+        </ul>
+        <p>كل ده بيعتمد على طبيعة البشرة وحسب الروتين. لازم نراعي اختلاف البشرة، ولازم ننتظر دورة التقشير تكتمل. عارفين إنو في دورة تقشير ما ينفع نقطعها في النص؟ أحياناً بعض الأشخاص ممكن يلاحظوا إنو جسمهم بقى أغمق، فيخافوا ويوقفوا المنتج. هنا بدل ما نتخلص من المشكلة ممكن نزيد مشكلة تانية، وهي الجلد الميت البكون منظره زي التصبغات في البشرة. عشان كده لازم نراعي استجابة البشرة وما نستعجل على النتيجة. أنا رطبت صح، النتيجة الحأقدر أصل ليها صح.</p>
+        <div class="note-box">
+          <h4>🌸 في حالة ظهور حبوب أو تحسس</h4>
+          <p>أحياناً بعض البشرات ممكن يحصل ليها تحسس من فيتامين C أو مكونات التقشير. حانستخدم المنتج بطريقة تانية: بناخد العبوة ونقسمها على جزئين، تقريباً 100 جرام، بناخد نصف العبوة ونخلطه مع زيوت مناسبة لبشرتك بنسبة 75 جرام (زيت لوز مر أو كنون أو أي زيت بناسبك عدا زيت الزيتون). ونرجع نستخدم المنتج عادي، من أول خطوة: نرطب الجسم يومين عشان نهدي التحسس، ومجرد ما التحسس يختفي بنرجع نستخدم المنتج بصورة طبيعية.</p>
+          <p style="margin-bottom:0;">النقطة دي بتقلل لينا من حدة فيتامين C مع التقشير، وما بتأخر لينا النتيجة، بالعكس المعادلة حتكون مناسبة أكتر لحساسية بشرتك.</p>
+        </div>
+        <p style="margin-top:12px;"><strong>❤️ نذكر إنو:</strong> دبل قلو منتج علاجي تجميلي، وهدف العناية بالبشرة ما هو تغيير لونك الطبيعي أو الوصول للتبييض المبالغ فيه. نحنا مع صحة البشرة ونعومتها وإشراقتها وتوحيد لونها والتفتيح التدريجي. نحنا ما مع التبييض نهائياً. واستخدام بالعافية ❤</p>
+      </div>
+    </article>
+
+    <!-- 9. زيت كنون -->
+    <article class="product-card" data-category="kanoon">
+      <button class="card-header" type="button">
+        <div class="product-icon">KN</div>
+        <div class="card-title-group">
+          <span class="card-badge">زيوت مغذية</span>
+          <div class="card-title">زيت كنون</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <p style="margin-top:12px;">زيت كنون مجموعة زيوت مغذيه للبشره.</p>
+        <ul>
+          <li>يستخدم طول الوقت ويفضل ما تتعرضي أثناء الاستخدام للشمس المباشره.</li>
+          <li>يمكن دمجه مع تركيبة الدبل قلو بلس وايضا تركيبة الدخان المتوهج.</li>
+          <li>مع الاستخدام المستمر حتلاحظي الفرق في طراوة جسمك وترطيبها بصوره واضحه.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 10. صابونية شقائق النعمان -->
+    <article class="product-card" data-category="anemone">
+      <button class="card-header" type="button">
+        <div class="product-icon">SN</div>
+        <div class="card-title-group">
+          <span class="card-badge">تنظيف وتنعيم</span>
+          <div class="card-title">صابونية شقائق النعمان</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <p style="margin-top:12px;">عشان تحصلي على أفضل نتيجة من الصابونية، اتبعي الخطوات دي بالترتيب:</p>
+        <ol>
+          <li><strong>تجهيز الجسم:</strong> بلّلي جسمك بالكامل بموية دافية، وتأكدي إن الموية وصلت لكل المناطق، وبعدها خليه شوية عشان الجلد يترطب ويكون جاهز.</li>
+          <li><strong>ناخد كميه بسيطه من الصابونية:</strong> في فنجان صغير أو أي وعاء نظيف، ونخففها بمويه دافيه، وبعدها وزعيها على الجسم بالكامل، وتأكدي إنها وصلت لكل المناطق بالتساوي. خلي الصابونية على جسمك لحدما يتشربها تمام وبعدها اغسلي بالمويه الدافيه.</li>
+          <li><strong>استخدام الليفة المغربية:</strong> بلّلي الليفة المغربية بموية دافية وممكن إضافة نقطتين خل للماء، وبعدها ابدئي الدعك بحركات دائرية خفيفة على الجسم.</li>
+          <li><strong>الترطيب العميق:</strong> بعد ما تخلصي، اغسلي جسمك كويس بالموية، وجففيه بالطبطبة، وبعدها استخدمي مرطب غني يساعد على ترطيب البشرة والمحافظة على حاجزها الطبيعي.</li>
+        </ol>
+        <div class="note-box">
+          <strong>كم مرة نستخدم الصابونية؟</strong>
+          <p style="margin:4px 0 0;">يفضل استخدامها من مرتين إلى ثلاث مرات في الشهر.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 11. تركيبة الدخان المتوهج -->
+    <article class="product-card" data-category="dokhan">
+      <button class="card-header" type="button">
+        <div class="product-icon">DM</div>
+        <div class="card-title-group">
+          <span class="card-badge">ترطيب عميق</span>
+          <div class="card-title">تركيبة الدخان المتوهج</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <p style="margin-top:12px;">التركيبة بتركز على الترطيب العميق للبشرة، والمساعدة في تقليل الجفاف والتشقق المصاحب لجلسات الدخان، عشان كده مهم تعرفي طريقة استخدامها الصحيحة.</p>
+        <ul>
+          <li><strong>أولاً: قبل الدخان:</strong> بمجرد ما تولعي حفرتك وتكوني جاهزة لجلسة الدخان، امسحي جسمك بتركيبة الدخان المتوهج، ووزعيها على كل جسمك.</li>
+          <li><strong>ثانياً: أثناء الدخان:</strong> لو قعدتي فترة في الدخان وحسيتي إن جسمك بدأ يسخن، امسحي التركيبه مره ثانيه.</li>
+          <li><strong>ثالثاً: بعد ما تخلصي الدخان:</strong> بعد ما تقومي من الدخان وتاخدي الشاور، ارجعي استخدمي تركيبة الدخان المتوهج على جسمك، عشان تواصلي روتين الترطيب والعناية ببشرتك.</li>
+          <li><strong>رابعاً: خلال اليوم:</strong> حتى لو ما عندك جلسة دخان في اليوم ده، ممكن تدخلي تركيبة الدخان المتوهج ضمن روتين العناية اليومي، للمحافظة على ترطيب الجسم وتقليل الجفاف.</li>
+        </ul>
+        <div class="note-box">
+          <p style="margin:0;">تركيبة الدخان المتوهج… خلي الترطيب جزء من روتينك!</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 12. اختبار التحسس -->
+    <article class="product-card" data-category="patchtest">
+      <button class="card-header" type="button">
+        <div class="product-icon">✓</div>
+        <div class="card-title-group">
+          <span class="card-badge">خطوة أمان مهمة</span>
+          <div class="card-title">اختبار التحسس</div>
+        </div>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="card-body">
+        <p style="margin-top:12px;">قبل ما تبدئي الاستخدام مهم جدًا تعملي اختبار التحسس للبشرة عشان تتأكدي إن المنتج مناسب ليكِ.</p>
+        <h4>طريقة الاختبار:</h4>
+        <ol>
+          <li>خدي نقطة صغيرة من الكريم أو السيروم.</li>
+          <li>حطيها على منطقة صغيرة من الجلد، زي الجزء الداخلي من الساعد، أو الرقبه.</li>
+          <li>راقبي المنطقة خلال 24 ساعة، وشوفي إذا ظهر أي احمرار، أو حكة، أو تورم، أو حبوب، أو تهيّج غير معتاد.</li>
+        </ol>
+        <p>أما لو ما ظهر أي تحسس، فيمكنك البدء باستخدام المنتج بالطريقة المحددة له، مع الالتزام بتعليمات الاستخدام.</p>
+      </div>
+    </article>
+
   </main>
 
   <footer>
-    © 2026 Glowing by Khansa Tabidy — جميع الحقوق محفوظة
+    <p class="brand-line">Glowing by Khansa Tabidy</p>
+    <p>قانون الجمال ❤️ — جميع الحقوق محفوظة © 2026</p>
   </footer>
 
   <script>
-    const products = [
-      {
-        id: "sun-glow-25",
-        name: "بكدج سن الـ 25",
-        category: "سن توهج الـ 25",
-        icon: "★",
-        badge: "مجموعة متكاملة",
-        content: `
-          <div class="info-section">
-            <div class="info-heading">أولاً: مكونات البكدج</div>
-            <ul class="info-list">
-              <li>تركيبة سن الـ 25</li>
-              <li>سيروم فلتر قلو</li>
-            </ul>
-          </div>
-          <div class="info-section">
-            <div class="info-heading">ثانياً: طريقة الاستخدام</div>
-            <ol class="info-list">
-              <li>غسل البشرة بغسول مناسب وترك نقاط ماء خفيفة.</li>
-              <li>مسح طبقة رقيقة من السيروم على كامل الوجه.</li>
-              <li>ترك السيروم لمدة نصف ساعة.</li>
-              <li>وضع طبقة رقيقة جداً من تركيبة سن الـ 25 لمدة 3 ساعات.</li>
-              <li>غسل البشرة واستخدام الترطيب والترميم.</li>
-            </ol>
-          </div>
-          <div class="info-section">
-            <div class="info-heading">ثالثاً: التدرج في ساعات الاستخدام</div>
-            <div class="schedule-grid">
-              <div class="schedule-item"><strong>اليوم 1 و 2</strong>3 ساعات</div>
-              <div class="schedule-item"><strong>اليوم 3 و 4</strong>5 ساعات</div>
-              <div class="schedule-item"><strong>اليوم 5</strong>7 ساعات</div>
-              <div class="schedule-item"><strong>اليوم 6 و 7</strong>إيقاف التركيبة (ترطيب وترميم فقط)</div>
-            </div>
-          </div>
-        `
-      },
-      {
-        id: "formula-25-sensitive",
-        name: "تركيبة الـ 25 (لأصحاب البشرة الحساسة)",
-        category: "تركيبة الـ 25",
-        icon: "25",
-        badge: "دليل البشرة الحساسة",
-        content: `
-          <div class="info-section">
-            <div class="info-heading">1. سبب التحسس</div>
-            <p class="info-text">قد يكون من مركبين: <strong>النياسيناميد</strong> أو <strong>الأسكوربيك أسيد (فيتامين C)</strong>، وأحياناً تفاعلهما معاً.</p>
-          </div>
-          <div class="info-section">
-            <div class="info-heading">2. أعراض التحسس</div>
-            <p class="info-text">يظهر التحسس على شكل إحمرار أو ظهور حبوب صغيرة (مثل حمو النيل).</p>
-          </div>
-          <div class="info-section warning">
-            <div class="info-heading">3. طريقة التعامل مع التحسس</div>
-            <ul class="info-list">
-              <li><strong>أولاً:</strong> التوقف والانتظار حتى يهدأ التحسس تماماً، مع استخدام (الفيلفيت قلو) أو مرطب/مرمم مناسب.</li>
-              <li><strong>ثانياً (بعد زوال التحسس) - التخفيف التدريجي:</strong> خلط (1 نقطة من التركيبة الـ 25 + 2 نقطة من المرطب + 1 نقطة من المرمم / الفيلفيت قلو).</li>
-            </ul>
-            <p class="info-text" style="margin-top:6px;"><strong>ملحوظة:</strong> هذه الطريقة تقلل من حدة فيتامين C والنياسيناميد وتجعلها مناسبة لبشرتك.</p>
-          </div>
-        `
-      },
-      {
-        id: "double-glow-plus",
-        name: "دبل قلو بلس",
-        category: "دبل قلو بلس",
-        icon: "+",
-        badge: "عناية مكثفة",
-        content: `
-          <div class="info-section">
-            <div class="info-heading">الخطوة الأولى: مرحلة الترطيب والتهيئة</div>
-            <p class="info-text">نرطب الجسم لمدة 2 إلى 3 أيام باستخدام زيت كنون، أو زيت اللوز المر، أو زيت بذور العنب، أو أي زيت مناسب لبشرتك (مرحلة مهمة جداً).</p>
-          </div>
-          <div class="info-section">
-            <div class="info-heading">الخطوة الثانية: مرحلة استخدام دبل قلو بلس</div>
-            <ul class="info-list">
-              <li>نوزع كمية مناسبة على الجسم (تجنب الوجه، الرقبة، والمناطق الحساسة).</li>
-              <li>يُترك من 5 إلى 7 ساعات، ثم نكتفي بالترطيب (لا يُشترط غسله إلا إذا لم تناسبك رائحته).</li>
-              <li>نستمر حتى تظهر القشرة بوضوح، مع استخدام زيت ومرطب (وممكن الأكياس) لتسهيل إخراج القشرة.</li>
-              <li>يمكن عمل سكراب أو دلكة أو عروكة أو حمام مغربي لإزالة القشرة والتمتع ببشرة موحدة.</li>
-            </ul>
-          </div>
-        `
-      },
-      {
-        id: "filter-glow",
-        name: "سيروم فيلتر قلو",
-        category: "فلتر قلو",
-        icon: "FG",
-        badge: "سيروم الإشراقة",
-        content: `
-          <div class="info-section">
-            <div class="info-heading">خطوات الاستخدام</div>
-            <ol class="info-list">
-              <li>اغسلي بشرتك كويس جداً بالغسول المناسب لنوع بشرتك.</li>
-              <li>خلي في بشرتك شوية نقاط موية.</li>
-              <li>وزّعي كمية مناسبة من السيروم بحركات دائرية خفيفة لتغطية كل البشرة.</li>
-              <li>اتركي السيروم لمدة 5 ساعات، ثم اغسلي بشرتك واستخدمي المرطب والمرمم.</li>
-            </ol>
-          </div>
-          <div class="info-section">
-            <div class="info-heading">أساسيات الروتين</div>
-            <ul class="info-list">
-              <li>غسول مناسب لنوع بشرتك.</li>
-              <li>مرطب مناسب لنوع بشرتك.</li>
-              <li>مرمم يساعد حاجز البشرة على التوازن.</li>
-              <li>واقي شمس بجودة عالية.</li>
-            </ul>
-          </div>
-          <div class="info-section warning">
-            <div class="info-heading">المحاذير أثناء الاستخدام</div>
-            <ul class="info-list">
-              <li>ممنوع التعرض للحرارة أو الشمس المباشرة أثناء فترة استخدام السيروم.</li>
-              <li>يُمنع منعاً باتاً استخدام الفيشل أو التقشير الكيميائي خلال هذه الفترة.</li>
-              <li>في حال الاضطرار للتعرض للحرارة، يجب استخدام واقي شمس (ويمكن استبداله بماسك بيتي في المطبخ).</li>
-            </ul>
-          </div>
-          <div class="info-section">
-            <div class="info-heading">في حال ظهور احمرار أو حبوب صغيرة</div>
-            <ul class="info-list">
-              <li>لا تقلقي، يحدث ذلك أحياناً بسبب تركيز فيتامين C العالي في السيروم.</li>
-              <li>قللي مدة استخدام السيروم إلى 3 ساعات مع زيادة فترة الترطيب والترميم (مرمم فيلفت قلو مناسب جداً).</li>
-              <li>بعد أن تهدأ البشرة تماماً نزيد المدة تدريجياً.</li>
-            </ul>
-          </div>
-        `
-      },
-      {
-        id: "velvet-glow",
-        name: "فيلفت قلو",
-        category: "فيلفت قلو",
-        icon: "VG",
-        badge: "مكونات مهدئة ومرممة",
-        content: `
-          <div class="info-section">
-            <div class="info-heading">طريقة الاستخدام</div>
-            <ul class="info-list">
-              <li>اغسلي وجهك جيداً بعد استخدام أي تركيبة أو سيروم أو بكدج.</li>
-              <li>امسحي كمية مناسبة من فيلفت قلو على البشرة.</li>
-              <li>يمكن تركه أطول فترة ممكنة لأنه آمن جداً، ويمكن دمجه مع الترطيب.</li>
-            </ul>
-          </div>
-          <div class="info-section">
-            <div class="info-heading">متى نستخدم فيلفت قلو؟</div>
-            <ul class="info-list">
-              <li>في حالات الاحمرار أو التحسس أو الالتهاب.</li>
-              <li>بعد كل مقشر أو كريم يحتوي على مواد تفتيح.</li>
-              <li>لدعم حاجز البشرة وحمايتها لكونه غنياً بمضادات الأكسدة.</li>
-              <li>آمن جداً أيضاً لترميم الأماكن الحساسة.</li>
-            </ul>
-          </div>
-          <div class="info-section warning">
-            <div class="info-heading">محاذير الاستخدام</div>
-            <p class="info-text">يُمنع التعرض للشمس أو الحرارة المباشرة أثناء استخدامه.</p>
-          </div>
-        `
-      },
-      {
-        id: "intimate",
-        name: "تركيبة أنتميت للمناطق الحساسة",
-        category: "انتيمنت",
-        icon: "IN",
-        badge: "عناية خاصة",
-        content: `
-          <div class="info-section">
-            <div class="info-heading">1. الخطوات الأساسية للاستخدام</div>
-            <ul class="info-list">
-              <li>نغسل المناطق الحساسة ونجففها كويس.</li>
-              <li>نأخذ كمية مناسبة من كريم أنتميت ونمسح على المناطق الحساسة [الرقبة - الإبطين - بين الفخذين - المؤخرة] مع مراعاة عدم إدخال التركيبة إلى داخل المهبل.</li>
-              <li>مدة الاستخدام من 4 إلى 6 ساعات، وبعدها نغسل التركيبة ونرطب بمرطب سوفتينر أو أي مرطب مناسب.</li>
-              <li>تُستخدم التركيبة 5 أيام في الأسبوع.</li>
-              <li>ظهور النتيجة يختلف من بشرة لأخرى وحسب عمق التصبغ.</li>
-            </ul>
-          </div>
-          <div class="info-section warning">
-            <div class="info-heading">2. المحاذير الواجب مراعاتها</div>
-            <ul class="info-list">
-              <li><strong>أولاً:</strong> لا نستخدم التركيبة مباشرة بعد إزالة الشعر، يجب الانتظار حتى تقفل المسامات.</li>
-              <li><strong>ثانياً:</strong> عدم استخدامها مباشرة بعد الليزر.</li>
-              <li><strong>ثالثاً:</strong> عدم تقشير المنطقة فيزيائياً وعدم الفرك.</li>
-              <li><strong>رابعاً:</strong> مراعاة اكتمال دورة التقشير مع الترطيب للحصول على أفضل نتيجة.</li>
-            </ul>
-          </div>
-        `
-      }
-    ];
-
-    const categories = ["الكل", "سن توهج الـ 25", "تركيبة الـ 25", "دبل قلو بلس", "فلتر قلو", "فيلفت قلو", "انتيمنت"];
-    let activeCategory = "الكل";
-
-    const filterBar = document.getElementById("filterBar");
-    const productsList = document.getElementById("productsList");
-
-    function renderFilters() {
-      filterBar.innerHTML = "";
-      categories.forEach(cat => {
-        const btn = document.createElement("button");
-        btn.className = "filter-btn" + (cat === activeCategory ? " active" : "");
-        btn.textContent = cat;
-        btn.onclick = () => {
-          activeCategory = cat;
-          renderFilters();
-          renderProducts();
-        };
-        filterBar.appendChild(btn);
+    const cards = document.querySelectorAll('.product-card');
+    cards.forEach(card => {
+      const header = card.querySelector('.card-header');
+      header.addEventListener('click', () => {
+        const isOpen = card.classList.contains('open');
+        cards.forEach(c => c.classList.remove('open'));
+        if (!isOpen) card.classList.add('open');
       });
-    }
+    });
 
-    function renderProducts() {
-      productsList.innerHTML = "";
-      const filtered = activeCategory === "الكل"
-        ? products
-        : products.filter(p => p.category === activeCategory);
-
-      filtered.forEach(product => {
-        const card = document.createElement("div");
-        card.className = "product-card";
-        card.innerHTML = `
-          <button class="card-header" type="button">
-            <div class="card-header-right">
-              <div class="card-icon">${product.icon}</div>
-              <div>
-                <div class="card-badge">${product.badge}</div>
-                <div class="card-title">${product.name}</div>
-              </div>
-            </div>
-            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-          <div class="card-body">
-            ${product.content}
-          </div>
-        `;
-        card.querySelector(".card-header").onclick = () => {
-          card.classList.toggle("open");
-        };
-        productsList.appendChild(card);
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+            card.classList.remove('open');
+          }
+        });
       });
-    }
-
-    renderFilters();
-    renderProducts();
+    });
   </script>
-
 </body>
 </html>
